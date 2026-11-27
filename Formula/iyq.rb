@@ -1,8 +1,8 @@
 class Iyq < Formula
   desc "Interactive yq: browse YAML/JSON as a collapsible tree and get the yq path"
   homepage "https://github.com/sjoerdsantema/iyq"
-  url "https://github.com/sjoerdsantema/iyq/archive/refs/tags/v0.0.0.tar.gz"
-  sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+  url "https://github.com/sjoerdsantema/iyq/archive/refs/tags/v0.1.0.tar.gz"
+  sha256 "f00d2e42965b0180af7e048df7df3d67f54959cd6bc16de01d079f9a20774fd5"
   license "MIT"
 
   depends_on "go" => :build
